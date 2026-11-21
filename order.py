@@ -1,0 +1,5 @@
+food=input("请输入你的主食")
+drink=input("请输入你的饮料")
+print("============")
+print("你点的主食是： "+food+"搭配： "+drink)
+print("============")

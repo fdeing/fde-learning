@@ -1,0 +1,16 @@
+age=20
+height=1.75
+name="菲菲"
+is_student=True
+print(age)
+print(height)
+print(name)
+print(is_student)
+print("----------")
+a=10
+b=3
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a%b)
