@@ -1,0 +1,10 @@
+user={
+    "name":"菲菲",
+    "age":20,
+    "city":"延安"
+}
+print(user["name"])
+print(user["age"])
+user["age"]=21
+user["hobby"]="敲代码"
+print(user)
