@@ -1,7 +1,8 @@
 import requests
-
-# 这里是你刚才申请的 API Key
-API_KEY = "sk-78e626ff6fce41459d9a945b3191a049" 
+import os
+from dotenv import load_dotenv
+load_dotenv()
+API_KEY=os.getenv("DEEPSEEK_KEY").strip()
 
 # 接口地址
 url = "https://api.deepseek.com/chat/completions"

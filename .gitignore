@@ -1,3 +1,4 @@
 .env
 _pycache_/
 *.log
+test*._pycache_
