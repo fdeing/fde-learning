@@ -2,3 +2,4 @@
 _pycache_/
 *.log
 test*.py
+.venv/
